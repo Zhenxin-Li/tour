@@ -29,6 +29,7 @@ jobs:
         run: |
           node check.cjs
           node budget-check.cjs
+          node group-check.cjs
           test -s dist/index.html
       - name: Configure Pages
         uses: actions/configure-pages@v5
