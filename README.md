@@ -11,9 +11,9 @@
 1. 打开本目录的 tour.Rproj。
 2. 首次预览安装 install.packages("servr")，再 Source preview.R。
 3. 修改 dist/ 中的 HTML、CSS、JavaScript，保存后刷新预览。
-4. 准备公开修改时运行 source("publish-github.R")，复制到 docs/、提交并推送到本仓库。
+4. 在 RStudio Git 面板勾选需要发布的修改，点击 Commit、填写说明并提交，再点击 Push。
 
-GitHub Pages 从 main 分支的 /docs 发布。dist/ 是编辑源码，docs/ 是网站发布副本；网站无需构建。脚本不自动删除旧资源，删除或改名后请检查 docs/ 中是否仍有旧文件。
+GitHub Actions 在每次 Push 到 main 后自动检查并直接发布 dist/，无需复制文件或运行发布脚本。部署配置在 .github/workflows/pages.yml。部署成功后访问 https://zhenxin-li.github.io/tour/ 。如果 Git 面板未出现，请关闭并重新打开 tour.Rproj。
 
 ## 主要文件
 
