@@ -6,4 +6,16 @@
 
 .la-cluster{background:#335a65;color:white;border:2px solid white;border-radius:22px;padding:7px;text-align:center;box-shadow:0 2px 9px #0004;font-weight:bold;cursor:pointer}
 
-.city-overview .la-marker:not(.active-la) .pin-label{display:none}
+
+
+.photo-credit{font-size:11px;line-height:1.55;color:#617278;margin:0 0 16px;overflow-wrap:anywhere}.photo-credit a{color:#227a69;text-decoration:underline}.photo-credit small{display:block;font-size:10px;margin-top:5px}
+/* Names stay visible whenever LA markers are expanded; stagger neighboring labels. */
+.la-marker .label-la-lacma,.la-marker .label-la-broad{left:auto;right:34px;top:-15px}
+.la-marker .label-la-urbanlight{left:auto;right:34px;top:22px}
+.la-marker .label-la-tarpits,.la-marker .label-la-disneyhall{top:-20px}
+.la-marker .label-la-market{left:auto;right:34px;top:20px}
+.la-marker .label-la-littletokyo{top:-10px}.la-marker .label-la-artsdistrict{top:24px}
+.la-marker .label-la-warner{top:-12px}.la-marker .label-la-universal{left:auto;right:34px;top:12px}
+
+.la-marker .label-leader{position:absolute;height:1px;background:#315b62a6;transform-origin:0 50%;pointer-events:none;z-index:-1}.la-marker .pin-label{pointer-events:auto}
+.la-marker .label-leader{z-index:0;background:#315b62b3}.la-marker .pin-label{z-index:1}.la-marker .pin>span:first-child{position:relative;z-index:2}
