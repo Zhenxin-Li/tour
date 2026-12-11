@@ -16,7 +16,7 @@ website：https://zhenxin-li.github.io/tour/
 - dist/style.css、dist/budget.css：Page style.
 - dist/assets/：Local photos, Leaflet resources, and PDF catalogs.
 
-洛杉矶新增景点已接入现有小组评分、共同偏好选点、预算及天数筛选。城市公交按游览日汇总，主题乐园与片场门票单列；动态票价上限为规划假设，可用真实报价覆盖。洛杉矶四日灵感路线可直接选用。新增卡片使用Wikimedia Commons实景照片，详情中显示摄影者、原始文件页和许可；原PDF仅覆盖西部16景。
+洛杉矶新增景点已接入现有小组评分、共同偏好选点、预算及天数筛选。城市公交按游览日汇总，主题乐园与片场门票单列；动态票价上限为规划假设，可用真实报价覆盖。洛杉矶四日灵感路线可直接选用。新增卡片使用Wikimedia Commons实景照片，详情中显示摄影者、原始文件页和许可；PDF图册已扩充为42页，包含西部16景与洛杉矶17景。
 
 已有Supabase数据库执行 `backend/002_los_angeles.sql`；新项目先执行001再执行002。现有小组及评分保留。2026-12-11已在tour项目执行002并完成17个新增景点评分及双身份同步验证。
 
@@ -25,3 +25,5 @@ website：https://zhenxin-li.github.io/tour/
 
 
 照片来源清单：`dist/assets/la-photo-sources.json`。照片作者、许可与出处同时保存在`dist/la-data.js`的`photoCredit`字段。地图展开洛杉矶后，景点名称常显；相邻景点错开标签。
+
+洛杉矶核心景点：格里菲斯天文台、好莱坞星光大道、环球影城、圣莫尼卡码头、盖蒂中心、The Broad。核心为初访推荐分类；阿纳海姆迪士尼单列为周边重点。PDF可下载文件：`dist/assets/southwest-guide.pdf`。
