@@ -19,3 +19,5 @@
 
 .la-marker .label-leader{position:absolute;height:1px;background:#315b62a6;transform-origin:0 50%;pointer-events:none;z-index:-1}.la-marker .pin-label{pointer-events:auto}
 .la-marker .label-leader{z-index:0;background:#315b62b3}.la-marker .pin-label{z-index:1}.la-marker .pin>span:first-child{position:relative;z-index:2}
+
+#sfCableOption[hidden]{display:none!important}
