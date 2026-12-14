@@ -34,6 +34,7 @@ jobs:
           node sf-check.cjs
           node sd-check.cjs
           node travel-check.cjs
+          node advice-check.cjs
           test -s dist/index.html
       - name: Configure Pages
         uses: actions/configure-pages@v5
