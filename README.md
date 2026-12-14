@@ -37,3 +37,6 @@ website：https://zhenxin-li.github.io/tour/
 - `backend/003_san_francisco.sql`：已有001/002的项目只执行003；首次部署按001、002、003顺序执行。保留小组和历史评分，仅扩大景点允许列表。
 - PDF图册为61页、51处景点。网页引用 `dist/assets/southwest-guide.pdf`；PDF为静态文件，修改JS资料后需另更新PDF。
 - GitHub Actions继续在Push后自动发布dist，并新增旧金山数据与预算检查。
+
+
+圣地亚哥扩充（2026-12-13）：新增16景、8处核心，数据在 `dist/sd-data.js`，照片与许可在 `dist/assets/sd-photo-sources.json`。小组数据库依序执行001、002、003后再执行 `backend/004_san_diego.sql`；旧评分保留。PDF共78页、67景。MTS按日汇总，可选科罗纳多渡轮；卡布里约须确认工作日84路，托里松只安排仍开放的海滩。RStudio修改后Commit和Push自动发布dist。
