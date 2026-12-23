@@ -232,5 +232,16 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "description": "Union Square, SF, as seen from the Cheesecake Factory.",
     "date": "2018-12-15"
+  },
+  {
+    "code": "sf-asian",
+    "image": "assets/sf-asian.jpg",
+    "file": "2017 Asian Art Museum.jpg",
+    "author": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Asian_Art_Museum.jpg",
+    "changes": "Wikimedia缩略版本；页面按版式裁切显示。资料照片不代表当前展览或开放状态。",
+    "retrieved": "2026-12-23"
   }
 ]
