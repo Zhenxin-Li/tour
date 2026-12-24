@@ -2,7 +2,7 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 global.window=global;vm.runInThisContext(fs.readFileSync('dist/data.js','utf8'));vm.runInThisContext(fs.readFileSync('dist/la-data.js','utf8'));
 global.Trip=require('./dist/routes.js');const B=require('./dist/budget.js'),M=require('./dist/group-model.js');
 const la=PARKS.filter(p=>p.group==='la'),pick=(...codes)=>PARKS.filter(p=>codes.includes(p.code));
-assert.equal(PARKS.length,33);assert.equal(la.length,17);assert.equal(new Set(PARKS.map(p=>p.code)).size,33);
+assert.equal(PARKS.length,34);assert.equal(la.length,18);assert.equal(new Set(PARKS.map(p=>p.code)).size,34);
 for(const p of la){assert(fs.existsSync('dist/'+p.image));for(const key of ['hours','fee','transit','duration','intro','official'])assert(p[key]);assert(p.lat>33&&p.lat<35&&p.lng < -117&&p.lng > -119);assert(p.ticket.hi>=p.ticket.lo)}
 const preset=pick('la-griffith','la-hollywood','la-universal','la-santamonica','la-venice','la-broad','la-disneyhall','la-market','la-littletokyo');
 assert.equal(Trip.cityDays(preset),4);assert.equal(Trip.estimate(preset).min,4);
@@ -16,5 +16,5 @@ assert(B.independent(PARKS.slice(0,16),settings).days===28);assert(B.independent
 assert(!B.fits({...plan,full:true},{...settings,days:3}));assert(!B.fits({...plan,full:true},{...settings,cap:1}));assert(B.fits({...plan,full:true},settings));
 let tight={...settings,days:1,cap:300,allowPartial:true};let partial=B.candidates(preset,tight).filter(p=>B.fits(p,tight));assert(partial.length);assert(partial.every(p=>!p.full&&p.missing.length&&p.days<=1&&p.hi<=300));
 assert.equal(M.summary({members:[{user_id:'a'}],ratings:[{user_id:'a',park_code:'la-griffith',score:5}]},'la-griffith').average,5);
-const migration=fs.readFileSync('backend/002_los_angeles.sql','utf8');for(const p of la)assert.equal(migration.split("'"+p.code+"'").length-1,2);
-console.log('PASS: 33 points, 17 LA records/assets, city day packing, Metro deduplication, theme tickets, mixed routes, group votes and budget/day filters.');
+const migration=fs.readFileSync('backend/006_huntington.sql','utf8');for(const p of la)assert.equal(migration.split("'"+p.code+"'").length-1,2);
+console.log('PASS: 34 points, 18 LA records/assets, city day packing, Metro deduplication, theme tickets, mixed routes, group votes and budget/day filters.');

@@ -202,5 +202,16 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "description": "Disneyland's Sleeping Beauty Castle, taken February 2024."
+  },
+  {
+    "code": "la-huntington",
+    "image": "assets/la-huntington.jpg",
+    "file": "Huntington Library Chinese garden.jpg",
+    "author": "Plane777",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Huntington_Library_Chinese_garden.jpg#Licensing",
+    "source": "https://commons.wikimedia.org/wiki/File:Huntington_Library_Chinese_garden.jpg",
+    "changes": "Wikimedia缩略版本；按版式裁切显示。历史资料照片不代表当前园区布置或开放状态。",
+    "retrieved": "2026-12-23"
   }
 ]

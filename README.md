@@ -67,3 +67,10 @@ website：https://zhenxin-li.github.io/tour/
 新增 `sf-asian`，旧金山19景、全站68景。基础预算按成人常设展$20，特展、免费日与优惠票请用实际报价调整。PDF为79页，博物馆第62页。
 
 新增数据库脚本 `backend/005_asian_art_museum.sql` 仅扩展允许评分的景点代码，保留组员权限和本人评分检查。云端项目已暂停，恢复后需要执行此脚本并验证同步；此前不要宣称新增景点评分已可跨设备使用。
+
+
+## 2026-12-23 The Huntington 与个人景点搜索
+
+全站69处精选景点。The Huntington见 `dist/la-data.js`；PDF为80页。搜索功能在 `dist/place-search.js` / `dist/place-search.css`，显式查询Wikipedia带坐标条目，允许手动添加、编辑、导入导出个人景点。个人景点保存在当前浏览器，不自动写入公共仓库、公共PDF或云端评分。预算为用户自填，来源和坐标须核实。
+
+用户已取消恢复暂停的Supabase项目。006脚本仅备存，不执行，不声称云端评分已恢复。

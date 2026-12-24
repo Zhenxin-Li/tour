@@ -1,0 +1,13 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');global.window=global;
+for(const f of ['data.js','la-data.js','sf-data.js','sd-data.js','travel-data.js','routes.js','budget.js','travel-engine.js','stay-advice.js','place-search.js'])vm.runInThisContext(fs.readFileSync('dist/'+f,'utf8'));
+const M=PlaceSearchModel,B=Budget;
+const raw={name:'Norton Simon Museum',lat:34.145,lng:-118.159,base:'la',hours:3,lo:20,hi:25,transfer:10,source:'https://www.nortonsimon.org/'};
+let x=M.normalize(raw);assert(x.code.startsWith('user-'));let p=M.toPark(x);assert.equal(p.custom,true);assert.equal(p.hub,'洛杉矶市区');assert.equal(p.photoSource,'');assert(Trip.isCity(p));
+assert.throws(()=>M.normalize({...raw,lat:91}));assert.throws(()=>M.normalize({...raw,hi:10}));assert.throws(()=>M.normalize({...raw,source:'javascript:alert(1)'}));assert.throws(()=>M.normalize({...raw,base:'unknown'}));
+let merged=M.merge([x],[{...raw,hours:4}]);assert.equal(merged.length,1);assert.equal(merged[0].code,x.code);assert.equal(merged[0].hours,4);
+assert.throws(()=>M.merge([x],[raw,{...raw,lat:'invalid'}]));assert.equal(x.hours,3);
+assert.equal(M.merge([],[raw],[p]).length,0);
+let s={...B.defaults,people:2};let row=B.localFor(p,s);assert.equal(row.lo,60);assert.equal(row.hi,70);assert.equal(row.status,'estimate');
+let plan=B.independent([p],s);assert.equal(plan.rows.filter(r=>r.id==='sf-transit').length,0);assert.equal(plan.rows.filter(r=>r.id==='la-transit').length,1);assert.equal(StayAdvice.calculate([p]).playDays,1);assert(StayAdvice.calculate([p]).bases[0].areas[0].name.includes('Downtown'));
+let hunt=PARKS.find(p=>p.code==='la-huntington');assert(hunt);let hp=B.independent([hunt],{...s,people:5});let taxi=hp.rows.find(r=>r.id==='la-huntington-transfer');assert.equal(taxi.lo,60);assert.equal(taxi.hi,120);assert.equal(hp.rows.find(r=>r.id==='local-la-huntington').lo,145);assert(StayAdvice.calculate([hunt]).bases[0].areas[0].name.includes('Pasadena'));
+console.log('PASS: personal place validation, safe sources, atomic import/deduplication, manual ticket/transport budgets, city planning and Huntington taxi vehicle units.');
