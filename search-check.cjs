@@ -11,3 +11,13 @@ let s={...B.defaults,people:2};let row=B.localFor(p,s);assert.equal(row.lo,60);a
 let plan=B.independent([p],s);assert.equal(plan.rows.filter(r=>r.id==='sf-transit').length,0);assert.equal(plan.rows.filter(r=>r.id==='la-transit').length,1);assert.equal(StayAdvice.calculate([p]).playDays,1);assert(StayAdvice.calculate([p]).bases[0].areas[0].name.includes('Downtown'));
 let hunt=PARKS.find(p=>p.code==='la-huntington');assert(hunt);let hp=B.independent([hunt],{...s,people:5});let taxi=hp.rows.find(r=>r.id==='la-huntington-transfer');assert.equal(taxi.lo,60);assert.equal(taxi.hi,120);assert.equal(hp.rows.find(r=>r.id==='local-la-huntington').lo,145);assert(StayAdvice.calculate([hunt]).bases[0].areas[0].name.includes('Pasadena'));
 console.log('PASS: personal place validation, safe sources, atomic import/deduplication, manual ticket/transport budgets, city planning and Huntington taxi vehicle units.');
+
+vm.runInThisContext(fs.readFileSync('dist/place-enrichment.js','utf8'));
+assert.deepEqual(PlaceEnrichment.admission('Adults: $25, Children: Free'),[25,25]);
+assert.deepEqual(PlaceEnrichment.admission('$29–$34'),[29,34]);
+assert.deepEqual(PlaceEnrichment.admission('Free'),[0,0]);
+assert.equal(PlaceEnrichment.admission('Children $4, adults $20'),null);
+const pending=M.toPark(M.normalize({...raw,lo:0,hi:0,pricePending:true}));
+assert(pending.pricePending);
+assert.equal(B.localFor(pending,s).hi,20);
+assert.match(pending.fee,/门票待确认/);
