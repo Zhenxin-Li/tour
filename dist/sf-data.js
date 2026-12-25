@@ -54,7 +54,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://www.goldengate.org/bridge/visiting-the-bridge/bikes-pedestrians/"
       }
-    ]
+    ],
+    "culture": true
   },
   {
     "id": 35,
@@ -114,7 +115,8 @@ window.PARKS.push(...[
         "label": "官方渡轮预订",
         "url": "https://alcatrazcitycruises.com/tickets/"
       }
-    ]
+    ],
+    "culture": false
   },
   {
     "id": 36,
@@ -170,7 +172,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://www.pier39.com/frequently-asked-questions/"
       }
-    ]
+    ],
+    "culture": false
   },
   {
     "id": 37,
@@ -226,7 +229,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://www.sftravel.com/article/visitors-guide-to-golden-gate-park"
       }
-    ]
+    ],
+    "culture": false
   },
   {
     "id": 38,
@@ -282,7 +286,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://calendar.calacademy.org/hours-admission"
       }
-    ]
+    ],
+    "culture": false
   },
   {
     "id": 39,
@@ -342,7 +347,8 @@ window.PARKS.push(...[
         "label": "城市政府场馆信息",
         "url": "https://www.sfhsa.org/san-francisco-museums-all"
       }
-    ]
+    ],
+    "culture": true
   },
   {
     "id": 40,
@@ -398,7 +404,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://www.sftravel.com/things-to-do/attractions/iconic-sf/lombard-street"
       }
-    ]
+    ],
+    "culture": false
   },
   {
     "id": 41,
@@ -454,7 +461,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://www.sftravel.com/neighborhoods/visit-chinatown"
       }
-    ]
+    ],
+    "culture": true
   },
   {
     "id": 42,
@@ -510,7 +518,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://www.ferrybuildingmarketplace.com/visit/"
       }
-    ]
+    ],
+    "culture": true
   },
   {
     "id": 43,
@@ -566,7 +575,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://www.nps.gov/prsf/planyourvisit/palace-of-fine-arts.htm"
       }
-    ]
+    ],
+    "culture": false
   },
   {
     "id": 44,
@@ -622,7 +632,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://sfrecpark.org/facilities/facility/details/Alamo-Square-323/"
       }
-    ]
+    ],
+    "culture": true
   },
   {
     "id": 45,
@@ -678,7 +689,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://sfrecpark.org/Facilities/Facility/Details/Twin-Peaks-384"
       }
-    ]
+    ],
+    "culture": false
   },
   {
     "id": 46,
@@ -734,7 +746,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://www.sfmoma.org/visit/"
       }
-    ]
+    ],
+    "culture": true
   },
   {
     "id": 47,
@@ -790,7 +803,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://www.exploratorium.edu/visit"
       }
-    ]
+    ],
+    "culture": false
   },
   {
     "id": 48,
@@ -804,7 +818,7 @@ window.PARKS.push(...[
     "anchor": "Coit Tower",
     "photo": "sf-coit",
     "caption": "科伊特塔 · 实景资料照片",
-    "intro": "电报山上的白色地标，以历史壁画和高处海湾视野著称。登塔费用与电梯状态要单独确认。",
+    "intro": "电报山上的白色地标，以历史壁画和高处海湾视野著称。登塔费用与电梯状态要单独确认。底层1934年壁画描绘了加州的街市、工厂和农业劳动，可与教会区的社区壁画对照欣赏。",
     "hours": "市公园官网列4-10月10:00-18:00，11-3月10:00-17:00；感恩节、圣诞节与元旦关闭，电梯可能停运。",
     "fee": "塔底壁画与公园免费；登塔成人预算$11-15/人为暂留区间，不同场馆页面标价不一致，须以预约或现场为准。",
     "transit": "Muni 39可到塔旁；也可沿Filbert/Greenwich阶梯登山，台阶多。登塔电梯维修时需核对替代安排。",
@@ -850,7 +864,8 @@ window.PARKS.push(...[
         "label": "登塔当前票价参考",
         "url": "https://thecoittower.com/before-you-go/"
       }
-    ]
+    ],
+    "culture": true
   },
   {
     "id": 49,
@@ -906,7 +921,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://presidio.gov/explore/attractions/presidio-tunnel-tops"
       }
-    ]
+    ],
+    "culture": false
   },
   {
     "id": 50,
@@ -962,7 +978,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://sfrecpark.org/Facilities/Facility/Details/Mission-Dolores-Park-357"
       }
-    ]
+    ],
+    "culture": false
   },
   {
     "id": 51,
@@ -1018,7 +1035,8 @@ window.PARKS.push(...[
         "label": "官方信息",
         "url": "https://www.sftravel.com/neighborhoods/union-square"
       }
-    ]
+    ],
+    "culture": false
   },
   {
     "id": 68,
@@ -1086,6 +1104,596 @@ window.PARKS.push(...[
         "label": "官方建议参观时长",
         "url": "https://about.asianart.org/visitor-faqs/"
       }
-    ]
+    ],
+    "culture": true
+  },
+  {
+    "id": 70,
+    "code": "sf-chsa",
+    "cn": "美国华人历史学会博物馆（美国华人历史博物馆）",
+    "en": "Chinese Historical Society of America Museum",
+    "short": "华人历史博物馆",
+    "state": "加利福尼亚州 CA · 旧金山",
+    "lat": 37.79389,
+    "lng": -122.40889,
+    "anchor": "Chinese Historical Society of America Museum",
+    "photo": "sf-chsa",
+    "caption": "美国华人历史学会博物馆（美国华人历史博物馆） · 实景资料照片",
+    "intro": "在建筑师朱莉娅·摩根设计的旧唐人街女青年会建筑中，了解华人移民、社区组织与美国社会的关系。",
+    "hours": "馆方列周三、周六10:00–17:00，2027年1月8日起周五11:00–16:00也开放。节假日查公告。",
+    "fee": "成人暂留 $15–25／人，属于预算估算，按实际选日票价调整。",
+    "transit": "Muni 30 路到 Stockton 与 Clay 附近，沿 Clay 上坡到 965 Clay St。",
+    "sights": [
+      "华裔移民生活史",
+      "唐人街历史建筑",
+      "轮换展览"
+    ],
+    "tip": "先看展，再沿 Clay 街下坡去花园角广场。",
+    "hub": "旧金山市区",
+    "days": 0.16666666666666666,
+    "visitHours": 1,
+    "duration": "1小时",
+    "fullDay": false,
+    "zone": "downtown",
+    "group": "sf",
+    "core": false,
+    "image": "assets/sf-chsa.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chinatown_YWCA_(8467462746).jpg",
+    "official": "https://chsa.org/",
+    "checked": "2026-12-23",
+    "ticket": {
+      "lo": 15,
+      "hi": 25,
+      "source": "https://chsa.org/"
+    },
+    "notice": "先看展，再沿 Clay 街下坡去花园角广场。",
+    "photoCredit": {
+      "file": "Chinatown_YWCA_(8467462746).jpg",
+      "author": "Gary Stevens",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chinatown_YWCA_(8467462746).jpg",
+      "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+      "retrieved": "2026-12-23"
+    },
+    "sources": [
+      {
+        "label": "参观指南",
+        "url": "https://chsa.org/"
+      },
+      {
+        "label": "参观问答",
+        "url": "https://chsa.org/faqs/"
+      }
+    ],
+    "culture": true
+  },
+  {
+    "id": 71,
+    "code": "sf-angel",
+    "cn": "天使岛移民站与拘留营房（天使岛移民局）",
+    "en": "Angel Island Immigration Station",
+    "short": "天使岛移民站",
+    "state": "加利福尼亚州 CA · 旧金山",
+    "lat": 37.8697,
+    "lng": -122.426,
+    "anchor": "Angel Island Immigration Station",
+    "photo": "sf-angel",
+    "caption": "天使岛移民站与拘留营房（天使岛移民局） · 实景资料照片",
+    "intro": "1910至1940年间，许多抵美移民在这里等候审查。营房墙上的中文诗刻记录了他们的思乡与抗争。",
+    "hours": "拘留营房通常每日11:00–14:30，另有独立开放的移民博物馆。按当日船班和闭馆公告安排。",
+    "fee": "成人自助参观营房 $5。含市区往返渡轮预留共 $25–36／人，已计船费和营房，岛上付费接送另计。",
+    "transit": "从 Ferry Building 的 B 门搭 Golden Gate Ferry 到 Ayala Cove，再沿岛北侧 Perimeter Road 步行约1.9公里到移民站。返程原路回码头。",
+    "sights": [
+      "营房中文诗刻",
+      "移民博物馆与旧医院",
+      "雾钟、海湾与户外展板"
+    ],
+    "tip": "先查回程末班船，至少预留45分钟走回码头。地图标在移民站，乘船起点为渡轮大厦。",
+    "hub": "旧金山市区",
+    "days": 1.0,
+    "visitHours": 6,
+    "duration": "6小时",
+    "fullDay": true,
+    "zone": "waterfront",
+    "group": "sf",
+    "core": false,
+    "image": "assets/sf-angel.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg",
+    "official": "https://www.aiisf.org/planyourvisit/",
+    "checked": "2026-12-23",
+    "ticket": {
+      "lo": 25,
+      "hi": 36,
+      "source": "https://www.aiisf.org/planyourvisit/"
+    },
+    "notice": "先查回程末班船，至少预留45分钟走回码头。地图标在移民站，乘船起点为渡轮大厦。",
+    "photoCredit": {
+      "file": "Detention center at U.S. Immigration Station Angel Island.jpg",
+      "author": "E bailey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg",
+      "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+      "retrieved": "2026-12-23"
+    },
+    "sources": [
+      {
+        "label": "参观指南",
+        "url": "https://www.aiisf.org/planyourvisit/"
+      },
+      {
+        "label": "船班与票价",
+        "url": "https://www.goldengate.org/ferry/angel-island-ferry/"
+      }
+    ],
+    "culture": true
+  },
+  {
+    "id": 72,
+    "code": "sf-lights",
+    "cn": "城市之光书店（北滩）",
+    "en": "City Lights Booksellers & Publishers",
+    "short": "城市之光书店",
+    "state": "加利福尼亚州 CA · 旧金山",
+    "lat": 37.79763,
+    "lng": -122.40658,
+    "anchor": "City Lights Booksellers & Publishers",
+    "photo": "sf-lights",
+    "caption": "城市之光书店（北滩） · 实景资料照片",
+    "intro": "北滩的独立书店兼出版社。沿书架找金斯堡和凯鲁亚克的作品，了解垮掉派文学与旧金山的联系。",
+    "hours": "每日10:00–22:00，假日另查。",
+    "fee": "入店免费，购书自费。",
+    "transit": "从唐人街沿 Columbus Ave 步行到 261 Columbus Ave；或乘 Muni 30 路到附近。",
+    "sights": [
+      "楼上诗歌区",
+      "独立出版物",
+      "Jack Kerouac Alley"
+    ],
+    "tip": "可与唐人街、北滩咖啡馆串联。",
+    "hub": "旧金山市区",
+    "days": 0.16666666666666666,
+    "visitHours": 1,
+    "duration": "1小时",
+    "fullDay": false,
+    "zone": "north",
+    "group": "sf",
+    "core": false,
+    "image": "assets/sf-lights.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:City_Lights_Booksellers.jpg",
+    "official": "https://citylights.com/bookstore/",
+    "checked": "2026-12-23",
+    "ticket": {
+      "lo": 0,
+      "hi": 0,
+      "source": "https://citylights.com/bookstore/"
+    },
+    "notice": "可与唐人街、北滩咖啡馆串联。",
+    "photoCredit": {
+      "file": "City_Lights_Booksellers.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:City_Lights_Booksellers.jpg",
+      "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+      "retrieved": "2026-12-23"
+    },
+    "sources": [
+      {
+        "label": "参观指南",
+        "url": "https://citylights.com/bookstore/"
+      }
+    ],
+    "culture": true
+  },
+  {
+    "id": 73,
+    "code": "sf-beat",
+    "cn": "垮掉派博物馆（暂时闭馆）",
+    "en": "The Beat Museum",
+    "short": "垮掉派博物馆",
+    "state": "加利福尼亚州 CA · 旧金山",
+    "lat": 37.7981,
+    "lng": -122.4062,
+    "anchor": "The Beat Museum",
+    "photo": "sf-beat",
+    "caption": "垮掉派博物馆（暂时闭馆） · 实景资料照片",
+    "intro": "北滩的文学博物馆，收藏垮掉派作家的书刊和个人物品。标记为原馆址，当前仅供街区外观定位。",
+    "hours": "因抗震加固暂时闭馆，重开日期请查官网。",
+    "fee": "仅计街区外观 $0，室内票价待重开后核对。",
+    "transit": "540 Broadway，城市之光书店斜对面，沿 Columbus Ave 步行即可。",
+    "sights": [
+      "馆舍外观",
+      "北滩文学街区"
+    ],
+    "tip": "暂时闭馆。建议改逛城市之光书店；所列半小时为周边散步。",
+    "hub": "旧金山市区",
+    "days": 0.08333333333333333,
+    "visitHours": 0.5,
+    "duration": "0.5小时",
+    "fullDay": false,
+    "zone": "north",
+    "group": "sf",
+    "core": false,
+    "image": "assets/sf-beat.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Beat_Museum_front_2.JPG",
+    "official": "https://www.kerouac.com/visit/",
+    "checked": "2026-12-23",
+    "ticket": {
+      "lo": 0,
+      "hi": 0,
+      "source": "https://www.kerouac.com/visit/"
+    },
+    "notice": "暂时闭馆。建议改逛城市之光书店；所列半小时为周边散步。",
+    "photoCredit": {
+      "file": "Beat_Museum_front_2.JPG",
+      "author": "BrokenSphere",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beat_Museum_front_2.JPG",
+      "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+      "retrieved": "2026-12-23"
+    },
+    "sources": [
+      {
+        "label": "参观指南",
+        "url": "https://www.kerouac.com/visit/"
+      }
+    ],
+    "culture": true
+  },
+  {
+    "id": 74,
+    "code": "sf-japan",
+    "cn": "日本城历史文化步行路线（和平广场）",
+    "en": "Japantown Heritage Walk · Peace Plaza",
+    "short": "日本城历史步道",
+    "state": "加利福尼亚州 CA · 旧金山",
+    "lat": 37.7851,
+    "lng": -122.4298,
+    "anchor": "Japantown Heritage Walk · Peace Plaza",
+    "photo": "sf-japan",
+    "caption": "日本城历史文化步行路线（和平广场） · 实景资料照片",
+    "intro": "从和平广场周边出发，沿街区解说牌了解日裔移民、二战期间的强制迁离与战后社区重建。",
+    "hours": "街区建议白天自助步行。历史学会导览须预约，周一至周五10:00–17:00可申请。",
+    "fee": "自助步行免费。NJAHS 导览成人 $25、学生 $20，至少10人，另行预约付款。",
+    "transit": "Muni 38 或38R到 Geary / Fillmore 一带，沿 Post Street 游览。",
+    "sights": [
+      "和平塔周边",
+      "日裔社区历史解说牌",
+      "Post Street 街区"
+    ],
+    "tip": "两人建议自助游。广场施工时依现场绕行标志通行，导览集合地点按预约确认。",
+    "hub": "旧金山市区",
+    "days": 0.3333333333333333,
+    "visitHours": 2,
+    "duration": "2小时",
+    "fullDay": false,
+    "zone": "central",
+    "group": "sf",
+    "core": false,
+    "image": "assets/sf-japan.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Japantown_at_Night_(3888292034).jpg",
+    "official": "https://www.sfjapantown.org/explore/walking-tours/",
+    "checked": "2026-12-23",
+    "ticket": {
+      "lo": 0,
+      "hi": 0,
+      "source": "https://www.sfjapantown.org/explore/walking-tours/"
+    },
+    "notice": "两人建议自助游。广场施工时依现场绕行标志通行，导览集合地点按预约确认。",
+    "photoCredit": {
+      "file": "Japantown_at_Night_(3888292034).jpg",
+      "author": "Justin Ennis from Ridgecrest, US",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Japantown_at_Night_(3888292034).jpg",
+      "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+      "retrieved": "2026-12-23"
+    },
+    "sources": [
+      {
+        "label": "参观指南",
+        "url": "https://www.sfjapantown.org/explore/walking-tours/"
+      },
+      {
+        "label": "团体导览条件",
+        "url": "https://www.njahs.org/walking-tours/"
+      }
+    ],
+    "culture": true
+  },
+  {
+    "id": 75,
+    "code": "sf-legion",
+    "cn": "荣勋宫美术馆（荣誉军团美术馆）",
+    "en": "Legion of Honor",
+    "short": "荣勋宫美术馆",
+    "state": "加利福尼亚州 CA · 旧金山",
+    "lat": 37.78446,
+    "lng": -122.50088,
+    "anchor": "Legion of Honor",
+    "photo": "sf-legion",
+    "caption": "荣勋宫美术馆（荣誉军团美术馆） · 实景资料照片",
+    "intro": "林肯公园的欧洲艺术收藏馆。穿过柱廊看庭院中的罗丹雕塑，再进馆看欧洲油画与装饰艺术。这里也是《迷魂记》取景地。",
+    "hours": "通常周二至周日9:30–17:15，周一闭馆，节假日及展厅调整查官网。",
+    "fee": "普通成人预留 $20–30，特展另核价。",
+    "transit": "市中心搭38R到 Geary / 33rd Ave 一带，转18路到 Legion of Honor。",
+    "sights": [
+      "罗丹《思想者》与雕塑收藏",
+      "欧洲绘画与装饰艺术",
+      "柱廊与《迷魂记》取景建筑"
+    ],
+    "tip": "和艺术宫 Palace of Fine Arts 是两处不同地点。当天馆藏轮换以现场为准。",
+    "hub": "旧金山市区",
+    "days": 0.4166666666666667,
+    "visitHours": 2.5,
+    "duration": "2.5小时",
+    "fullDay": false,
+    "zone": "goldenpark",
+    "group": "sf",
+    "core": false,
+    "image": "assets/sf-legion.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Bretteville_Spreckels_Gallery,_Legion_of_Honor.jpg",
+    "official": "https://www.famsf.org/visit/legion-of-honor",
+    "checked": "2026-12-23",
+    "ticket": {
+      "lo": 20,
+      "hi": 30,
+      "source": "https://www.famsf.org/visit/legion-of-honor"
+    },
+    "notice": "和艺术宫 Palace of Fine Arts 是两处不同地点。当天馆藏轮换以现场为准。",
+    "photoCredit": {
+      "file": "Bretteville Spreckels Gallery, Legion of Honor.jpg",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bretteville_Spreckels_Gallery,_Legion_of_Honor.jpg",
+      "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+      "retrieved": "2026-12-23"
+    },
+    "sources": [
+      {
+        "label": "参观指南",
+        "url": "https://www.famsf.org/visit/legion-of-honor"
+      },
+      {
+        "label": "18路站点",
+        "url": "https://www.sfmta.com/routes/18-46th-avenue"
+      }
+    ],
+    "culture": true
+  },
+  {
+    "id": 76,
+    "code": "sf-balmy",
+    "cn": "教会区巴尔米巷壁画",
+    "en": "Balmy Alley",
+    "short": "巴尔米壁画巷",
+    "state": "加利福尼亚州 CA · 旧金山",
+    "lat": 37.75178,
+    "lng": -122.41241,
+    "anchor": "Balmy Alley",
+    "photo": "sf-balmy",
+    "caption": "教会区巴尔米巷壁画 · 实景资料照片",
+    "intro": "24街旁的住宅小巷，车库门与围墙上的壁画讲述中美洲移民、社区记忆和社会运动。",
+    "hours": "户外街巷，建议白天看画。",
+    "fee": "自行步行免费，付费壁画导览另计。",
+    "transit": "搭 BART 到24th St Mission，沿24街向东走到 Harrison 与 Treat 之间的巷口。",
+    "sights": [
+      "社区壁画",
+      "拉丁裔移民故事",
+      "24街沿线艺术"
+    ],
+    "tip": "可先到24街 Precita Eyes 访客中心了解壁画背景。请给住宅出入口留出通道。",
+    "hub": "旧金山市区",
+    "days": 0.16666666666666666,
+    "visitHours": 1,
+    "duration": "1小时",
+    "fullDay": false,
+    "zone": "mission",
+    "group": "sf",
+    "core": false,
+    "image": "assets/sf-balmy.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:BalmyAlleyLookingNorth.jpg",
+    "official": "https://www.precitaeyes.org/",
+    "checked": "2026-12-23",
+    "ticket": {
+      "lo": 0,
+      "hi": 0,
+      "source": "https://www.precitaeyes.org/"
+    },
+    "notice": "可先到24街 Precita Eyes 访客中心了解壁画背景。请给住宅出入口留出通道。",
+    "photoCredit": {
+      "file": "BalmyAlleyLookingNorth.jpg",
+      "author": "Orin Zebest from San Francisco, CA, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BalmyAlleyLookingNorth.jpg",
+      "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+      "retrieved": "2026-12-23"
+    },
+    "sources": [
+      {
+        "label": "参观指南",
+        "url": "https://www.precitaeyes.org/"
+      }
+    ],
+    "culture": true
+  },
+  {
+    "id": 77,
+    "code": "sf-clarion",
+    "cn": "教会区克拉里恩巷壁画",
+    "en": "Clarion Alley",
+    "short": "克拉里恩壁画巷",
+    "state": "加利福尼亚州 CA · 旧金山",
+    "lat": 37.76258,
+    "lng": -122.42065,
+    "anchor": "Clarion Alley",
+    "photo": "sf-clarion",
+    "caption": "教会区克拉里恩巷壁画 · 实景资料照片",
+    "intro": "连接 Mission 和 Valencia 街的壁画巷，沿路能看到艺术家对住房、社区变迁与社会议题的回应。",
+    "hours": "公共街巷，白天参观光线较好。",
+    "fee": "步行免费。",
+    "transit": "搭 BART 到16th St Mission，向南步行到17街以南、18街以北的巷口。",
+    "sights": [
+      "持续更新的街头壁画",
+      "社区公共艺术",
+      "Valencia 街"
+    ],
+    "tip": "可从多洛雷斯公园步行过来。两条壁画巷相隔多个街区，留出转场时间。",
+    "hub": "旧金山市区",
+    "days": 0.08333333333333333,
+    "visitHours": 0.5,
+    "duration": "0.5小时",
+    "fullDay": false,
+    "zone": "mission",
+    "group": "sf",
+    "core": false,
+    "image": "assets/sf-clarion.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Clarion_alley_sf.jpg",
+    "official": "https://www.sftravel.com/article/spend-day-mission-district",
+    "checked": "2026-12-23",
+    "ticket": {
+      "lo": 0,
+      "hi": 0,
+      "source": "https://www.sftravel.com/article/spend-day-mission-district"
+    },
+    "notice": "可从多洛雷斯公园步行过来。两条壁画巷相隔多个街区，留出转场时间。",
+    "photoCredit": {
+      "file": "Clarion alley sf.jpg",
+      "author": "victorgrigas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Clarion_alley_sf.jpg",
+      "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+      "retrieved": "2026-12-23"
+    },
+    "sources": [
+      {
+        "label": "参观指南",
+        "url": "https://www.sftravel.com/article/spend-day-mission-district"
+      }
+    ],
+    "culture": true
+  },
+  {
+    "id": 78,
+    "code": "sf-hitch",
+    "cn": "希区柯克的旧金山步行导览（亨廷顿公园喷泉集合）",
+    "en": "Alfred Hitchcock’s San Francisco · Huntington Park Fountain",
+    "short": "希区柯克导览",
+    "state": "加利福尼亚州 CA · 旧金山",
+    "lat": 37.79218,
+    "lng": -122.41212,
+    "anchor": "Alfred Hitchcock’s San Francisco · Huntington Park Fountain",
+    "photo": "sf-hitch",
+    "caption": "希区柯克的旧金山步行导览（亨廷顿公园喷泉集合） · 实景资料照片",
+    "intro": "跟着 SF City Guides 从诺布山走向联合广场，看希区柯克如何用坡道、城市建筑和视角制造悬念。",
+    "hours": "仅按官网公布的导览场次集合。建议提前15分钟到场。",
+    "fee": "免费志愿者导览，欢迎自愿捐款。",
+    "transit": "乘 Muni 1 路到 Clay / Taylor 附近，步行至 Huntington Park 中央喷泉。结束后可从联合广场步行去 Powell 站。",
+    "sights": [
+      "亨廷顿公园集合点",
+      "诺布山电影场景",
+      "联合广场终点"
+    ],
+    "tip": "标记为集合点，沿途有陡下坡。请先核实当日场次与集合说明。",
+    "hub": "旧金山市区",
+    "days": 0.3333333333333333,
+    "visitHours": 2,
+    "duration": "2小时",
+    "fullDay": false,
+    "zone": "downtown",
+    "group": "sf",
+    "core": false,
+    "image": "assets/sf-hitch.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "official": "https://www.sfcityguides.org/tour/alfred-hitchcocks-san-francisco/",
+    "checked": "2026-12-23",
+    "ticket": {
+      "lo": 0,
+      "hi": 0,
+      "source": "https://www.sfcityguides.org/tour/alfred-hitchcocks-san-francisco/"
+    },
+    "notice": "标记为集合点，沿途有陡下坡。请先核实当日场次与集合说明。",
+    "photoCredit": {
+      "file": "Huntington Park - San Francisco, CA - DSC02379.JPG",
+      "author": "Daderot",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+      "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+      "retrieved": "2026-12-23"
+    },
+    "sources": [
+      {
+        "label": "参观指南",
+        "url": "https://www.sfcityguides.org/tour/alfred-hitchcocks-san-francisco/"
+      },
+      {
+        "label": "1路公交",
+        "url": "https://www.sfmta.com/routes/1-california"
+      }
+    ],
+    "culture": true
+  },
+  {
+    "id": 79,
+    "code": "sf-cable",
+    "cn": "旧金山缆车博物馆（电缆车博物馆）",
+    "en": "San Francisco Cable Car Museum",
+    "short": "缆车博物馆",
+    "state": "加利福尼亚州 CA · 旧金山",
+    "lat": 37.794675,
+    "lng": -122.411396,
+    "anchor": "San Francisco Cable Car Museum",
+    "photo": "sf-cable",
+    "caption": "旧金山缆车博物馆（电缆车博物馆） · 实景资料照片",
+    "intro": "这座博物馆也是缆车动力机房。站在观景平台上，可以看大轮如何带动地下钢缆，再对照老车厢理解坡城交通史。",
+    "hours": "周二至周四10:00–16:00，周五至周日10:00–17:00，周一闭馆。元旦、感恩节和圣诞节闭馆。",
+    "fee": "免费入馆，乘坐缆车需另付车费。",
+    "transit": "乘 Powell–Hyde 或 Powell–Mason 缆车到 Washington / Mason；也可从华人历史博物馆往西北步行上坡。",
+    "sights": [
+      "运转中的缆车动力轮",
+      "历史车厢",
+      "地下钢缆装置"
+    ],
+    "tip": "想省车费可以步行到馆；坡道较陡。线路预算中的缆车体验可单独勾选。",
+    "hub": "旧金山市区",
+    "days": 0.16666666666666666,
+    "visitHours": 1,
+    "duration": "1小时",
+    "fullDay": false,
+    "zone": "downtown",
+    "group": "sf",
+    "core": false,
+    "image": "assets/sf-cable.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Cable_Car_Power_House_MC.jpg",
+    "official": "https://www.cablecarmuseum.org/info.html",
+    "checked": "2026-12-23",
+    "ticket": {
+      "lo": 0,
+      "hi": 0,
+      "source": "https://www.cablecarmuseum.org/info.html"
+    },
+    "notice": "想省车费可以步行到馆；坡道较陡。线路预算中的缆车体验可单独勾选。",
+    "photoCredit": {
+      "file": "Cable Car Power House MC.jpg",
+      "author": "Christian Mehlführer, User:Chmehl",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cable_Car_Power_House_MC.jpg",
+      "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+      "retrieved": "2026-12-23"
+    },
+    "sources": [
+      {
+        "label": "参观指南",
+        "url": "https://www.cablecarmuseum.org/info.html"
+      }
+    ],
+    "culture": true
   }
 ]);

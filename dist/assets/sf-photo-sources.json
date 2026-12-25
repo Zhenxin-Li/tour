@@ -243,5 +243,115 @@
     "source": "https://commons.wikimedia.org/wiki/File:2017_Asian_Art_Museum.jpg",
     "changes": "Wikimedia缩略版本；页面按版式裁切显示。资料照片不代表当前展览或开放状态。",
     "retrieved": "2026-12-23"
+  },
+  {
+    "code": "sf-chsa",
+    "image": "assets/sf-chsa.jpg",
+    "file": "Chinatown_YWCA_(8467462746).jpg",
+    "author": "Gary Stevens",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinatown_YWCA_(8467462746).jpg",
+    "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+    "retrieved": "2026-12-23"
+  },
+  {
+    "code": "sf-angel",
+    "image": "assets/sf-angel.jpg",
+    "file": "Detention center at U.S. Immigration Station Angel Island.jpg",
+    "author": "E bailey",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg",
+    "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+    "retrieved": "2026-12-23"
+  },
+  {
+    "code": "sf-lights",
+    "image": "assets/sf-lights.jpg",
+    "file": "City_Lights_Booksellers.jpg",
+    "author": "Coolcaesar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:City_Lights_Booksellers.jpg",
+    "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+    "retrieved": "2026-12-23"
+  },
+  {
+    "code": "sf-beat",
+    "image": "assets/sf-beat.jpg",
+    "file": "Beat_Museum_front_2.JPG",
+    "author": "BrokenSphere",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beat_Museum_front_2.JPG",
+    "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+    "retrieved": "2026-12-23"
+  },
+  {
+    "code": "sf-japan",
+    "image": "assets/sf-japan.jpg",
+    "file": "Japantown_at_Night_(3888292034).jpg",
+    "author": "Justin Ennis from Ridgecrest, US",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Japantown_at_Night_(3888292034).jpg",
+    "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+    "retrieved": "2026-12-23"
+  },
+  {
+    "code": "sf-legion",
+    "image": "assets/sf-legion.jpg",
+    "file": "Bretteville Spreckels Gallery, Legion of Honor.jpg",
+    "author": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bretteville_Spreckels_Gallery,_Legion_of_Honor.jpg",
+    "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+    "retrieved": "2026-12-23"
+  },
+  {
+    "code": "sf-balmy",
+    "image": "assets/sf-balmy.jpg",
+    "file": "BalmyAlleyLookingNorth.jpg",
+    "author": "Orin Zebest from San Francisco, CA, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BalmyAlleyLookingNorth.jpg",
+    "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+    "retrieved": "2026-12-23"
+  },
+  {
+    "code": "sf-clarion",
+    "image": "assets/sf-clarion.jpg",
+    "file": "Clarion alley sf.jpg",
+    "author": "victorgrigas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Clarion_alley_sf.jpg",
+    "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+    "retrieved": "2026-12-23"
+  },
+  {
+    "code": "sf-hitch",
+    "image": "assets/sf-hitch.jpg",
+    "file": "Huntington Park - San Francisco, CA - DSC02379.JPG",
+    "author": "Daderot",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+    "retrieved": "2026-12-23"
+  },
+  {
+    "code": "sf-cable",
+    "image": "assets/sf-cable.jpg",
+    "file": "Cable Car Power House MC.jpg",
+    "author": "Christian Mehlführer, User:Chmehl",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cable_Car_Power_House_MC.jpg",
+    "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
+    "retrieved": "2026-12-23"
   }
 ]

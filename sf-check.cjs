@@ -2,7 +2,7 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 global.window=global;for(const f of ['data.js','la-data.js','sf-data.js'])vm.runInThisContext(fs.readFileSync('dist/'+f,'utf8'));
 global.Trip=require('./dist/routes.js');const B=require('./dist/budget.js'),M=require('./dist/group-model.js');
 const sf=PARKS.filter(p=>p.group==='sf'),pick=(...codes)=>PARKS.filter(p=>codes.includes(p.code));
-assert.equal(PARKS.length,53);assert.equal(sf.length,19);assert.equal(sf.filter(p=>p.core).length,8);assert.equal(new Set(PARKS.map(p=>p.code)).size,53);
+assert.equal(PARKS.length,63);assert.equal(sf.length,29);assert.equal(sf.filter(p=>p.core).length,8);assert.equal(new Set(PARKS.map(p=>p.code)).size,63);
 for(const p of sf){assert(fs.existsSync('dist/'+p.image));for(const field of ['hours','fee','transit','duration','intro','official'])assert(p[field]);assert(p.lat>37.7&&p.lat<37.9&&p.lng > -122.55&&p.lng < -122.3);assert(p.photoCredit.author&&p.photoCredit.license&&p.photoCredit.source.startsWith('https://commons.wikimedia.org/wiki/File:'))}
 const preset=pick('sf-bridge','sf-presidio','sf-palace','sf-lombard','sf-wharf','sf-alcatraz','sf-ferry','sf-chinatown','sf-union');
 assert.equal(Trip.estimate(preset).min,3);let s={...B.defaults,people:2,days:3,cap:3000,year:2026},p=B.independent(preset,s);
@@ -15,9 +15,9 @@ assert.equal(B.independent(PARKS.slice(0,16),s).days,28);assert.equal(Trip.sortS
 assert(!B.fits({...p,full:true},{...s,cap:1}));assert(!B.fits({...p,full:true},{...s,days:2}));assert(B.fits({...p,full:true},s));
 let tight={...s,days:1,cap:300,allowPartial:true};assert(B.candidates(preset,tight).some(p=>B.fits(p,tight)&&!p.full&&p.missing.length));
 assert.equal(M.summary({members:[{user_id:'a'}],ratings:[{user_id:'a',park_code:'sf-bridge',score:5}]},'sf-bridge').average,5);
-const migration=fs.readFileSync('backend/006_huntington.sql','utf8');for(const p of PARKS)assert.equal(migration.split("'"+p.code+"'").length-1,2);
+const migration=fs.readFileSync('backend/007_sf_culture.sql','utf8');for(const p of PARKS)assert.equal(migration.split("'"+p.code+"'").length-1,2);
 const alca=Trip.TOURS.find(t=>t.id==='sf-alcatraz');let fixed=B.fixed(alca,pick('sf-alcatraz'),s);assert(fixed.rows.some(r=>r.id==='tour-sf-alcatraz'));assert(!fixed.rows.some(r=>r.id==='local-sf-alcatraz'));assert(fixed.rows.some(r=>r.id==='sf-transit'));
-console.log('PASS: 53 destinations, 19 SF photos/credits, 8 core landmarks, 3-day itinerary, no duplicated ferry/Muni costs, optional cable car, mixed-city transfers, score summaries and strict budget/day filters.');
+console.log('PASS: 63 destinations, 29 SF photos/credits, 8 core landmarks, 3-day itinerary, no duplicated ferry/Muni costs, optional cable car, mixed-city transfers, score summaries and strict budget/day filters.');
 const museum=pick('sf-asian');assert.equal(museum.length,1);assert.equal(museum[0].visitHours,3);
 const mb=B.independent(museum,s);assert.equal(mb.rows.find(r=>r.id==='local-sf-asian').hi,40);assert.equal(mb.rows.filter(r=>r.id==='sf-transit').length,1);assert(!mb.privateNeeded);
 assert.equal(M.summary({members:[{user_id:'a'},{user_id:'b'}],ratings:[{user_id:'a',park_code:'sf-asian',score:5},{user_id:'b',park_code:'sf-asian',score:3}]},'sf-asian').average,4);
