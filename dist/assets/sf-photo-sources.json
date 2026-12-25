@@ -353,5 +353,31 @@
     "source": "https://commons.wikimedia.org/wiki/File:Cable_Car_Power_House_MC.jpg",
     "changes": "Wikimedia Commons 缩略图，按页面版式裁切。历史照片中的街景和作品可能已变化。",
     "retrieved": "2026-12-23"
+  },
+  {
+    "code": "sf-oldmission",
+    "article": "Mission Dolores Cemetery",
+    "image": "assets/sf-oldmission.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/San_Francisco,_CA_USA_-_Mission_San_Francisco_de_Asis_(1776)_-_Cemetery_Garden_-_panoramio_(3).jpg",
+    "file": "San_Francisco,_CA_USA_-_Mission_San_Francisco_de_Asis_(1776)_-_Cemetery_Garden_-_panoramio_(3).jpg",
+    "author": "MARELBU",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Francisco,_CA_USA_-_Mission_San_Francisco_de_Asis_(1776)_-_Cemetery_Garden_-_panoramio_(3).jpg",
+    "changes": "原图按网页布局裁切显示。",
+    "retrieved": "2026-12-23"
+  },
+  {
+    "code": "sf-fortpoint",
+    "article": "Fort Point National Historic Site",
+    "image": "assets/sf-fortpoint.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/SF_Fort_Point_GGB_CA.jpg",
+    "file": "SF Fort Point GGB CA.jpg",
+    "author": "Daniel Schwen",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "source": "https://commons.wikimedia.org/wiki/File:SF Fort Point GGB CA.jpg",
+    "changes": "原图按网页布局裁切显示。",
+    "retrieved": "2026-12-23"
   }
 ]

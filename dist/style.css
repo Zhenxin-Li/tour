@@ -21,3 +21,13 @@
 .la-marker .label-leader{z-index:0;background:#315b62b3}.la-marker .pin-label{z-index:1}.la-marker .pin>span:first-child{position:relative;z-index:2}
 
 #sfCableOption[hidden]{display:none!important}
+
+.film-guide{margin:0 8px 14px;padding:16px;background:#f4f6ef;border-left:3px solid #38756b;color:#243e40;font-size:14px;line-height:1.65;border-radius:6px}
+.film-guide h2{font-size:18px;margin:0 0 6px}
+.film-guide ol{list-style:none;margin:0;padding:0}
+.film-guide li{border-top:1px solid #d6e1dc;margin-top:12px;padding-top:10px}
+.film-guide p{margin:7px 0;color:#445c5d}
+.film-guide strong{display:block;font-size:13px;margin:3px 0}
+.film-guide button,.film-guide a{color:#086553;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.film-guide button{background:none;padding:4px 0;border:0;text-align:left;font-size:15px;cursor:pointer}
+.detail-body .film-guide{margin:12px 0}

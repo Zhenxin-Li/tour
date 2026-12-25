@@ -1034,9 +1034,22 @@ window.PARKS.push(...[
       {
         "label": "官方信息",
         "url": "https://www.sftravel.com/neighborhoods/union-square"
+      },
+      {
+        "label": "电影场景对照",
+        "url": "https://www.movie-locations.com/movies/b/Birds.php"
       }
     ],
-    "culture": false
+    "culture": true,
+    "filmStop": {
+      "order": 2,
+      "time": "11:30",
+      "film": "《群鸟》The Birds · 1963",
+      "scene": "开场时梅拉妮穿过联合广场去宠物店。希区柯克牵着两只狗从店里走出来。看广场西南角 Geary 与 Powell 的街景。",
+      "leg": "午餐后约 12:10 从 Geary & Powell 搭向西的 38 普通车，到 Geary & 32nd Ave，走到 33rd Ave 换 18 路往 Legion of Honor，坐到终点。",
+      "start": "Geary St & Powell St",
+      "end": "Legion of Honor"
+    }
   },
   {
     "id": 68,
@@ -1418,7 +1431,7 @@ window.PARKS.push(...[
     "intro": "林肯公园的欧洲艺术收藏馆。穿过柱廊看庭院中的罗丹雕塑，再进馆看欧洲油画与装饰艺术。这里也是《迷魂记》取景地。",
     "hours": "通常周二至周日9:30–17:15，周一闭馆，节假日及展厅调整查官网。",
     "fee": "普通成人预留 $20–30，特展另核价。",
-    "transit": "市中心搭38R到 Geary / 33rd Ave 一带，转18路到 Legion of Honor。",
+    "transit": "市中心搭38 普通车到 Geary / 32nd Ave 一带，转18路到 Legion of Honor。",
     "sights": [
       "罗丹《思想者》与雕塑收藏",
       "欧洲绘画与装饰艺术",
@@ -1460,9 +1473,22 @@ window.PARKS.push(...[
       {
         "label": "18路站点",
         "url": "https://www.sfmta.com/routes/18-46th-avenue"
+      },
+      {
+        "label": "电影场景对照",
+        "url": "https://reelsf.com/reelsf/vertigo-art-gallery"
       }
     ],
-    "culture": true
+    "culture": true,
+    "filmStop": {
+      "order": 3,
+      "time": "13:15",
+      "film": "《迷魂记》Vertigo · 1958",
+      "scene": "玛德琳在第 6 展厅凝视《卡洛塔肖像》。花束与发髻呼应画中人。肖像是电影道具，现已撤下。",
+      "leg": "14:30 搭 18 路到 33rd & Geary，换 38 东行至 Park Presidio Blvd，转 28 北行至 Golden Gate Bridge/Parking Lot。循 Fort Point 标志下坡约 20–30 分钟。",
+      "start": "Legion of Honor",
+      "end": "Golden Gate Bridge Welcome Center"
+    }
   },
   {
     "id": 76,
@@ -1695,5 +1721,143 @@ window.PARKS.push(...[
       }
     ],
     "culture": true
+  },
+  {
+    "id": 80,
+    "code": "sf-oldmission",
+    "cn": "多洛雷斯老教堂与墓园",
+    "en": "Mission Dolores Cemetery",
+    "short": "多洛雷斯教堂墓园",
+    "state": "加利福尼亚州 CA · 旧金山",
+    "lat": 37.7641,
+    "lng": -122.42685,
+    "anchor": "Mission Dolores Cemetery",
+    "photo": "sf-oldmission",
+    "caption": "多洛雷斯老教堂与墓园 · 实景照片",
+    "intro": "从老教堂进入花园与历史墓园。看早期旧金山居民的墓碑和本地植物。",
+    "hours": "周一至周五 10:00–16:00，周末 10:00–17:00，节庆另查。",
+    "fee": "成人按 $10 预留捐款，个人参观金额请向入口确认。",
+    "transit": "BART 16th St Mission 出站，沿 16th St 向西步行约 12–15 分钟，至 3321 16th St 访客入口。",
+    "sights": [
+      "从老教堂进入花园与历史墓园",
+      "看早期旧金山居民的墓碑和本地植物"
+    ],
+    "tip": "请尊重墓园和礼拜活动。影片中的卡洛塔墓碑为道具。",
+    "hub": "旧金山市区",
+    "days": 0.16666666666666666,
+    "visitHours": 1,
+    "duration": "1小时",
+    "fullDay": false,
+    "zone": "mission",
+    "group": "sf",
+    "core": false,
+    "image": "assets/sf-oldmission.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:San_Francisco,_CA_USA_-_Mission_San_Francisco_de_Asis_(1776)_-_Cemetery_Garden_-_panoramio_(3).jpg",
+    "official": "https://www.missiondolores.org/old-mission",
+    "checked": "2026-12-23",
+    "ticket": {
+      "lo": 0,
+      "hi": 10,
+      "source": "https://www.missiondolores.org/old-mission"
+    },
+    "notice": "请尊重墓园和礼拜活动。影片中的卡洛塔墓碑为道具。",
+    "photoCredit": {
+      "file": "San_Francisco,_CA_USA_-_Mission_San_Francisco_de_Asis_(1776)_-_Cemetery_Garden_-_panoramio_(3).jpg",
+      "author": "MARELBU",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:San_Francisco,_CA_USA_-_Mission_San_Francisco_de_Asis_(1776)_-_Cemetery_Garden_-_panoramio_(3).jpg",
+      "changes": "原图按网页布局裁切显示。",
+      "retrieved": "2026-12-23"
+    },
+    "sources": [
+      {
+        "label": "开放与交通",
+        "url": "https://www.missiondolores.org/old-mission"
+      },
+      {
+        "label": "电影场景对照",
+        "url": "https://www.movie-locations.com/movies/v/Vertigo.php"
+      }
+    ],
+    "culture": true,
+    "filmStop": {
+      "order": 1,
+      "time": "10:00",
+      "film": "《迷魂记》Vertigo · 1958",
+      "scene": "斯科蒂跟着玛德琳穿过老教堂，看见她停在卡洛塔的墓碑前。",
+      "leg": "从 16th St Mission 站步行到教堂。10:45 原路走回，搭 BART 往市中心，经 Civic Center 到 Powell St，沿 Powell 向北走到广场。",
+      "start": "16th St Mission BART Station",
+      "end": "Powell Street BART Station"
+    }
+  },
+  {
+    "id": 81,
+    "code": "sf-fortpoint",
+    "cn": "金门大桥下的 Fort Point 海堤",
+    "en": "Fort Point National Historic Site",
+    "short": "Fort Point 海堤",
+    "state": "加利福尼亚州 CA · 旧金山",
+    "lat": 37.81036,
+    "lng": -122.47646,
+    "anchor": "Fort Point National Historic Site",
+    "photo": "sf-fortpoint",
+    "caption": "金门大桥下的 Fort Point 海堤 · 实景照片",
+    "intro": "从海堤仰望金门大桥南端的钢拱。沿 Marine Drive 观察桥下的海湾与堡垒外墙。",
+    "hours": "外围通常每天可到，建议白天前往。堡内另有开放日，遇大潮或施工查公园公告。",
+    "fee": "外围和堡垒免费。",
+    "transit": "Muni 28 到 Golden Gate Bridge/Parking Lot，按 Fort Point 路标步行下坡约 20–30 分钟，回程上坡另留 30 分钟。",
+    "sights": [
+      "从海堤仰望金门大桥南端的钢拱",
+      "沿 Marine Drive 观察桥下的海湾与堡垒外墙"
+    ],
+    "tip": "大潮可能封闭海堤。封路或天色已晚时留在 Welcome Center 一带观桥。",
+    "hub": "旧金山市区",
+    "days": 0.16666666666666666,
+    "visitHours": 1,
+    "duration": "1小时",
+    "fullDay": false,
+    "zone": "presidio",
+    "group": "sf",
+    "core": false,
+    "image": "assets/sf-fortpoint.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:SF Fort Point GGB CA.jpg",
+    "official": "https://www.nps.gov/fopo/index.htm",
+    "checked": "2026-12-23",
+    "ticket": {
+      "lo": 0,
+      "hi": 0,
+      "source": "https://www.nps.gov/fopo/index.htm"
+    },
+    "notice": "大潮可能封闭海堤。封路或天色已晚时留在 Welcome Center 一带观桥。",
+    "photoCredit": {
+      "file": "SF Fort Point GGB CA.jpg",
+      "author": "Daniel Schwen",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "source": "https://commons.wikimedia.org/wiki/File:SF Fort Point GGB CA.jpg",
+      "changes": "原图按网页布局裁切显示。",
+      "retrieved": "2026-12-23"
+    },
+    "sources": [
+      {
+        "label": "开放与交通",
+        "url": "https://www.nps.gov/fopo/index.htm"
+      },
+      {
+        "label": "电影场景对照",
+        "url": "https://www.movie-locations.com/movies/v/Vertigo.php"
+      }
+    ],
+    "culture": true,
+    "filmStop": {
+      "order": 4,
+      "time": "16:00",
+      "film": "《迷魂记》Vertigo · 1958",
+      "scene": "玛德琳从金门大桥南端下方的海堤跳进海湾，斯科蒂下水救她。取景在堡垒外侧。",
+      "leg": "天黑前沿步道上坡回大桥车站，搭 28 往 Daly City，在 Park Presidio & Geary 换 38 东行，至 O’Farrell & Powell 返回联合广场。",
+      "start": "Golden Gate Bridge Welcome Center",
+      "end": "Union Square San Francisco"
+    }
   }
 ]);

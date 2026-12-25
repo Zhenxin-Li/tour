@@ -1,6 +1,6 @@
 /* Curated transport and tour references, checked 2026-12-10. No live availability. */
 (function(root){
-const SF_ORDER=["sf-bridge", "sf-presidio", "sf-palace", "sf-lombard", "sf-wharf", "sf-alcatraz", "sf-coit", "sf-beat", "sf-lights", "sf-cable", "sf-chsa", "sf-hitch", "sf-exploratorium", "sf-ferry", "sf-angel", "sf-chinatown", "sf-union", "sf-sfmoma", "sf-asian", "sf-japan", "sf-painted", "sf-legion", "sf-park", "sf-deyoung", "sf-academy", "sf-dolores", "sf-clarion", "sf-balmy", "sf-twinpeaks"];
+const SF_ORDER=["sf-bridge", "sf-fortpoint", "sf-presidio", "sf-palace", "sf-lombard", "sf-wharf", "sf-alcatraz", "sf-coit", "sf-beat", "sf-lights", "sf-cable", "sf-chsa", "sf-hitch", "sf-exploratorium", "sf-ferry", "sf-angel", "sf-chinatown", "sf-union", "sf-sfmoma", "sf-asian", "sf-japan", "sf-painted", "sf-legion", "sf-park", "sf-deyoung", "sf-academy", "sf-oldmission", "sf-dolores", "sf-clarion", "sf-balmy", "sf-twinpeaks"];
 const ORDER=SF_ORDER.concat(["la-santamonica", "la-venice", "la-getty", "la-beverly", "la-lacma", "la-urbanlight", "la-tarpits", "la-hollywood", "la-griffith", "la-universal", "la-warner", "la-broad", "la-disneyhall", "la-market", "la-littletokyo", "la-artsdistrict", "la-huntington", "la-disneyland"].concat(["sd-zoo", "sd-balboa", "sd-art", "sd-oldtown", "sd-lajolla", "sd-birch", "sd-torrey", "sd-mission", "sd-sunset", "sd-cabrillo", "sd-maritime", "sd-littleitaly", "sd-midway", "sd-seaport", "sd-gaslamp", "sd-coronado"]).concat(['jotr','deva','zion','brca','care','arch','cany','blca','meve','chcu','monument','antelope','horseshoe','grca','pefo','sedona']));
 const TOURS=[
 {id:'sf-alcatraz',name:'恶魔岛官方渡轮与监狱语音导览',operator:'Alcatraz City Cruises',kind:'shared',days:.5,hub:'旧金山Pier 33集合往返，不含酒店接送',covers:['sf-alcatraz'],url:'https://alcatrazcitycruises.com/tickets/',note:'含往返渡轮及Cellhouse语音导览；不是全程由向导带队。标准日游预算为规划预留，按所选日期核价。普通海湾巡航不登岛。'},
@@ -46,10 +46,20 @@ const LEG={
 'cany|meve':{title:'Moab至Durango／Cortez',text:'可询价Moab至Durango的季节性商业接送，再参加梅萨维德当地团；不是随到随走的公交。',kind:'custom',url:'https://hermosatours.net/moab-shuttles.html',label:'询价Moab至Durango接送'}
 };
 let preferredCityOrder=[];function setCityOrder(ids){preferredCityOrder=[...new Set(ids)].filter(id=>root.TravelData?.CITIES.some(c=>c.id===id))}
-function sortStops(parks){let applied=preferredCityOrder.length&&parks.every(p=>preferredCityOrder.includes(root.TravelData?.cityFor(p)));return [...parks].sort((a,b)=>(applied?preferredCityOrder.indexOf(root.TravelData.cityFor(a))-preferredCityOrder.indexOf(root.TravelData.cityFor(b)):0)||ORDER.indexOf(a.code)-ORDER.indexOf(b.code))}
+function sortStops(parks){
+ if(parks.length===4 && parks.every(p=>p.filmStop))return [...parks].sort((a,b)=>a.filmStop.order-b.filmStop.order);
+ let applied=preferredCityOrder.length&&parks.every(p=>preferredCityOrder.includes(root.TravelData?.cityFor(p)));return [...parks].sort((a,b)=>(applied?preferredCityOrder.indexOf(root.TravelData.cityFor(a))-preferredCityOrder.indexOf(root.TravelData.cityFor(b)):0)||ORDER.indexOf(a.code)-ORDER.indexOf(b.code))}
 const isLA=p=>p.group==='la',isSF=p=>p.group==='sf',isSD=p=>p.group==='sd',isCity=p=>!!p.custom||isLA(p)||isSF(p)||isSD(p);
 function cityDays(ps){let full=ps.filter(p=>p.fullDay).length,h=ps.filter(p=>!p.fullDay).reduce((n,p)=>n+p.visitHours,0);return full+Math.ceil(h/6)}
+function filmDirections(s){
+ const params=new URLSearchParams({api:'1',origin:s.start+', San Francisco, CA',destination:s.end+', San Francisco, CA',travelmode:'transit'});
+ return 'https://www.google.com/maps/dir/?'+params;
+}
 function legFor(a,b){
+ if(a.filmStop && b.filmStop?.order===a.filmStop.order+1){
+  const s=a.filmStop;
+  return {title:a.short+' → '+b.short,text:s.leg,kind:'transit',url:filmDirections(s),label:'查看本段公交换乘'};
+ }
 if((a.custom||b.custom)&&a.hub===b.hub)return {title:a.short+" → "+b.short,text:"自选景点交通尚未核实。按所选基地查询往返交通；自行填写的额外交通预算另计，不代表景点间有直达公交。",kind:"transit",url:"https://www.google.com/maps/dir/?api=1&origin="+a.lat+","+a.lng+"&destination="+b.lat+","+b.lng+"&travelmode=transit",label:"查询实际公交路线"};
 if(isSD(a)&&isSD(b))return {title:a.short+' → '+b.short,text:'到达下一站：'+b.transit+' '+(a.zone===b.zone?'同一区域可结合步行。':'跨区通常预留45-90分钟，海岸远端可能更久。')+' MTS普通公交与Trolley按日汇总；普通区域日票涵盖BREEZE/SPRINTER，渡轮和COASTER另票。',kind:'transit',url:'https://www.google.com/maps/dir/?api=1&origin='+a.lat+','+a.lng+'&destination='+b.lat+','+b.lng+'&travelmode=transit',label:'查看本段公交换乘'};
 if((isSD(a)&&isLA(b))||(isLA(a)&&isSD(b)))return {title:a.hub+' → '+b.hub,text:'可乘Amtrak Pacific Surfliner连接Los Angeles Union Station与San Diego Santa Fe Depot，通常约3小时，另留两端市内换乘时间；也可比较直达长途巴士。出行前查铁路施工与替代巴士公告，票价按所选日期确认。',kind:'transit',url:'https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/',label:'查海岸列车及施工公告'};
@@ -63,5 +73,5 @@ const key=a.code+'|'+b.code;if(LEG[key])return {...LEG[key]};if(a.hub===b.hub)re
 function matches(parks,sharedOnly=false){let ids=new Set(parks.map(p=>p.code));return TOURS.map(t=>({...t,matched:t.covers.filter(x=>ids.has(x)),extras:t.covers.filter(x=>!ids.has(x))})).filter(t=>t.matched.length&&(!sharedOnly||t.kind==='shared'||t.kind==='transit')).sort((a,b)=>b.matched.length-a.matched.length||a.extras.length-b.extras.length||a.days-b.days)}
 function estimate(parks){if(!parks.length)return {min:0,max:0};if(parks.some(isSD)){let city=cityDays(parks.filter(isSD)),other=parks.filter(p=>!isSD(p));if(!other.length)return {min:city,max:city+1};let n=estimate(other);return {min:city+n.min+1,max:city+n.max+2}}if(parks.some(isSF)){let city=cityDays(parks.filter(isSF)),other=parks.filter(p=>!isSF(p));if(!other.length)return {min:city,max:city+1};let n=estimate(other);return {min:city+n.min+1,max:city+n.max+2}}let all=matches(parks).find(t=>t.matched.length===parks.length&&t.kind==='shared');let local=parks.reduce((n,p)=>n+p.days,0);if(all&&all.days<=3)return {min:all.days,max:all.days+1,shortTour:all};if(parks.every(isLA)){let n=cityDays(parks);return {min:n,max:n+1}}if(parks.some(isLA)){let n=estimate(parks.filter(p=>!isLA(p))),c=cityDays(parks.filter(isLA));return {min:n.min+c+1,max:n.max+c+2}}if(parks.length===16)return {min:28,max:30};if(parks.length===1)return {min:Math.max(1,Math.ceil(local)),max:Math.max(2,Math.ceil(local)+1)};let stops=sortStops(parks),changes=stops.slice(1).filter((p,i)=>p.hub!==stops[i].hub).length;let min=Math.ceil(local+changes*.6+1);return {min,max:min+2}}
 if(root.PARKS)ORDER.push(...root.PARKS.filter(p=>p.custom).map(p=>p.code));
-root.Trip={setCityOrder,isSD,isSF,isCity,isLA,cityDays,ORDER,TOURS,sortStops,legFor,matches,estimate};if(typeof module!=='undefined')module.exports=root.Trip;
+root.Trip={setCityOrder,isSD,isSF,isCity,isLA,cityDays,ORDER,TOURS,sortStops,legFor,filmDirections,matches,estimate};if(typeof module!=='undefined')module.exports=root.Trip;
 })(typeof window==='undefined'?globalThis:window);
